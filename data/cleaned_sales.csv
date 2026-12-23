@@ -1,0 +1,601 @@
+order_id,order_date,city,category,product,quantity,unit_price,discount,total_amount,payment_method,sales_channel,customer_rating
+ORD10448,2026-02-13,Pune,Fashion,Cotton T-Shirt,3.0,1839.8,10,4139.55,Cash On Delivery,Online,4.7
+ORD10486,2026-02-20,Pune,Fashion,Denim Jacket,3.0,557.15,10,1504.3,Card,Online,4.0
+ORD10216,2026-06-05,Bengaluru,Books,Data Science Handbook,4.0,901.41,10,3245.08,Upi,Online,4.1
+ORD10213,2026-03-11,Bengaluru,Electronics,Smart Watch,1.0,2389.21,10,2150.29,Upi,Retail Store,2.65
+ORD10481,2026-04-15,Bengaluru,Fashion,Denim Jacket,2.0,1589.62,10,2861.32,Upi,Online,4.3
+ORD10516,2026-06-29,Chennai,Home & Kitchen,Air Fryer,2.0,2379.44,25,3569.16,Cash On Delivery,Online,3.3
+ORD10164,2026-06-27,Hyderabad,Fitness,Resistance Bands,3.0,1833.36,0,5500.08,Cash On Delivery,Retail Store,4.4
+ORD10078,2026-01-01,Coimbatore,Home & Kitchen,Mixer Grinder,2.0,5610.67,10,10099.21,Upi,Online,4.8
+ORD10528,2026-06-23,Pune,Home & Kitchen,Steel Bottle,1.0,4914.22,20,3931.38,Upi,Retail Store,3.7
+ORD10146,2026-03-04,Bengaluru,Home & Kitchen,Steel Bottle,4.0,5642.01875,0,13498.152500000002,Upi,Retail Store,3.5
+ORD10266,2026-06-17,Coimbatore,Books,Atomic Habits,3.0,751.87,25,1691.71,Cash On Delivery,Online,4.3
+ORD10032,2026-03-08,Bengaluru,Fashion,Cotton T-Shirt,2.0,1080.42,5,2052.8,Upi,Marketplace,4.7
+ORD10056,2026-01-09,Bengaluru,Electronics,Smart Watch,1.0,4608.84,25,3456.63,Card,Online,3.0
+ORD10091,2026-06-23,Hyderabad,Electronics,Wireless Earbuds,1.0,2821.26,0,2821.26,Upi,Retail Store,4.1
+ORD10558,2026-03-11,Madurai,Books,Data Science Handbook,4.0,997.24,10,3590.06,Card,Online,4.0
+ORD10077,2026-06-16,Bengaluru,Electronics,Laptop Stand,1.0,1379.46,0,1379.46,Upi,Online,4.2
+ORD10003,2026-06-11,Bengaluru,Books,Data Science Handbook,1.0,1269.7,10,1142.73,Upi,Retail Store,3.8
+ORD10369,2026-06-22,Hyderabad,Electronics,Laptop Stand,1.0,2260.65,10,2147.62,Upi,Online,5.0
+ORD10396,2026-06-21,Hyderabad,Electronics,Wireless Earbuds,2.0,4953.13,0,9906.26,Card,Online,5.0
+ORD10287,2026-01-23,Coimbatore,Electronics,Bluetooth Speaker,1.0,2541.38,10,2033.1,Card,Online,4.7
+ORD10132,2026-01-07,Coimbatore,Fitness,Skipping Rope,2.0,358.93,10,646.07,Cash On Delivery,Online,5.0
+ORD10149,2026-04-26,Pune,Electronics,Laptop Stand,2.0,1756.46,15,2985.98,Card,Online,4.3
+ORD10050,2026-05-23,Hyderabad,Home & Kitchen,Steel Bottle,3.0,2464.66,0,7393.98,Card,Retail Store,4.8
+ORD10588,2026-06-23,Chennai,Electronics,Smart Watch,1.0,4096.87,15,3482.34,Cash On Delivery,Online,3.0
+ORD10438,2026-06-23,Chennai,Home & Kitchen,Mixer Grinder,1.0,4868.21,15,4137.98,Upi,Online,3.8
+ORD10111,2026-01-26,Chennai,Fashion,Running Shoes,4.0,2596.93,0,10387.72,Upi,Online,4.1
+ORD10258,2026-04-23,Pune,Books,Atomic Habits,4.0,844.2,0,3376.8,Upi,Marketplace,3.9
+ORD10579,2026-01-21,Coimbatore,Books,Python Crash Course,3.0,431.45,0,1294.35,Card,Online,4.1
+ORD10257,2026-03-13,Chennai,Books,Python Crash Course,2.0,902.94,5,1715.59,Upi,Retail Store,3.7
+ORD10335,2026-05-02,Coimbatore,Electronics,Wireless Earbuds,1.0,2911.58,10,2620.42,Upi,Online,3.5
+ORD10262,2026-03-31,Pune,Fashion,Running Shoes,4.0,1176.84,0,4707.36,Cash On Delivery,Marketplace,4.7
+ORD10185,2026-04-24,Coimbatore,Electronics,Wireless Earbuds,5.0,1501.93,10,6758.69,Upi,Marketplace,4.4
+ORD10555,2026-01-12,Bengaluru,Home & Kitchen,Mixer Grinder,2.0,2297.38,25,3446.07,Upi,Online,4.8
+ORD10133,2026-03-01,Hyderabad,Fashion,Running Shoes,1.0,2465.62,25,1849.21,Upi,Retail Store,4.1
+ORD10488,2026-03-07,Coimbatore,Electronics,Bluetooth Speaker,3.0,2426.5,25,5459.62,Cash On Delivery,Marketplace,4.1
+ORD10336,2026-03-06,Bengaluru,Electronics,Wireless Earbuds,1.0,2880.06,5,2736.06,Upi,Online,3.8
+ORD10110,2026-04-17,Bengaluru,Home & Kitchen,Steel Bottle,1.0,2120.07,10,1908.06,Upi,Online,4.0
+ORD10182,2026-04-09,Hyderabad,Books,Ikigai,1.0,1128.75,10,1015.88,Net Banking,Online,4.2
+ORD10600,2026-01-29,Hyderabad,Fashion,Cotton T-Shirt,1.0,1921.93,10,1729.74,Cash On Delivery,Marketplace,3.7
+ORD10382,2026-02-20,Pune,Fashion,Running Shoes,2.0,1568.53,0,3137.06,Upi,Online,4.6
+ORD10040,2026-05-05,Hyderabad,Home & Kitchen,Mixer Grinder,1.0,4069.72,0,4069.72,Card,Online,4.2
+ORD10087,2026-01-19,Pune,Home & Kitchen,Steel Bottle,4.0,3961.61,10,13498.152500000002,Upi,Retail Store,3.8
+ORD10079,2026-06-28,Madurai,Fitness,Resistance Bands,2.0,1646.36,25,2469.54,Card,Online,4.9
+ORD10319,2026-01-15,Pune,Fashion,Sunglasses,1.0,643.23,10,482.42,Upi,Online,5.0
+ORD10209,2026-02-17,Hyderabad,Home & Kitchen,Air Fryer,1.0,4580.4,10,4351.38,Upi,Marketplace,4.7
+ORD10261,2026-01-27,Bengaluru,Fashion,Denim Jacket,4.0,577.95,0,2311.8,Cash On Delivery,Marketplace,5.0
+ORD10514,2026-04-23,Bengaluru,Electronics,Usb-C Hub,1.0,4338.64,15,3687.84,Cash On Delivery,Marketplace,4.7
+ORD10345,2026-03-02,Madurai,Electronics,Usb-C Hub,1.0,4490.67,0,4490.67,Card,Retail Store,4.3
+ORD10557,2026-01-04,Pune,Electronics,Bluetooth Speaker,5.0,1420.74,20,5682.96,Net Banking,Retail Store,4.1
+ORD10282,2026-04-12,Coimbatore,Home & Kitchen,Air Fryer,1.0,765.92,10,689.33,Upi,Retail Store,4.2
+ORD10011,2026-06-25,Madurai,Fitness,Dumbbell Set,3.0,920.62,20,2209.49,Upi,Marketplace,3.9
+ORD10260,2026-06-15,Hyderabad,Home & Kitchen,Non-Stick Pan,1.0,2341.81,15,1990.54,Upi,Retail Store,3.0
+ORD10312,2026-04-25,Bengaluru,Home & Kitchen,Steel Bottle,3.0,3261.66,10,8806.48,Upi,Online,3.5
+ORD10136,2026-06-08,Coimbatore,Books,Python Crash Course,1.0,602.8,15,512.38,Upi,Retail Store,4.1
+ORD10435,2026-06-08,Madurai,Home & Kitchen,Air Fryer,5.0,5118.6,10,13498.152500000002,Card,Online,4.1
+ORD10211,2026-05-09,Pune,Books,Ikigai,5.0,905.53,0,4527.65,Card,Online,4.1
+ORD10031,2026-04-04,Hyderabad,Books,Data Science Handbook,1.0,835.07,5,793.32,Upi,Online,5.0
+ORD10580,2026-04-13,Madurai,Fashion,Sunglasses,2.0,2399.69,15,4079.47,Upi,Retail Store,4.0
+ORD10483,2026-06-14,Bengaluru,Electronics,Usb-C Hub,2.0,4103.63,20,6565.81,Upi,Marketplace,4.9
+ORD10193,2026-01-09,Madurai,Fashion,Sunglasses,1.0,1060.04,15,901.03,Card,Retail Store,5.0
+ORD10510,2026-04-12,Chennai,Home & Kitchen,Steel Bottle,4.0,5642.01875,0,13498.152500000002,Card,Online,4.5
+ORD10589,2026-06-03,Madurai,Fitness,Skipping Rope,2.0,1462.14,10,2631.85,Card,Online,4.0
+ORD10301,2026-05-21,Chennai,Electronics,Smart Watch,3.0,1153.82,10,3115.31,Upi,Marketplace,3.6
+ORD10057,2026-05-21,Madurai,Electronics,Usb-C Hub,4.0,3476.87,10,12516.73,Card,Online,3.9
+ORD10197,2026-01-14,Pune,Home & Kitchen,Steel Bottle,1.0,4963.64,15,4219.09,Upi,Marketplace,4.8
+ORD10536,2026-01-14,Pune,Fashion,Running Shoes,4.0,2110.51,0,8442.04,Upi,Retail Store,4.3
+ORD10236,2026-05-24,Bengaluru,Electronics,Bluetooth Speaker,2.0,2589.23,5,4919.54,Cash On Delivery,Online,5.0
+ORD10273,2026-05-15,Chennai,Fashion,Denim Jacket,2.0,918.84,5,1745.8,Upi,Online,4.1
+ORD10025,2026-04-07,Pune,Books,Atomic Habits,4.0,531.64,5,2020.23,Upi,Online,3.4
+ORD10083,2026-06-01,Coimbatore,Home & Kitchen,Mixer Grinder,1.0,4514.36,10,3385.77,Upi,Retail Store,4.0
+ORD10159,2026-04-20,Hyderabad,Electronics,Wireless Earbuds,2.0,1924.96,20,3079.94,Upi,Online,3.9
+ORD10544,2026-05-27,Madurai,Fitness,Skipping Rope,1.0,626.7,10,564.03,Cash On Delivery,Online,4.1
+ORD10221,2026-04-17,Hyderabad,Fitness,Dumbbell Set,1.0,1044.02,0,1044.02,Net Banking,Online,4.6
+ORD10593,2026-02-15,Coimbatore,Fitness,Resistance Bands,1.0,1014.28,10,912.85,Card,Marketplace,3.9
+ORD10071,2026-02-21,Madurai,Fashion,Cotton T-Shirt,1.0,2684.79,0,2684.79,Card,Marketplace,4.4
+ORD10358,2026-03-12,Bengaluru,Electronics,Usb-C Hub,2.0,2152.74,10,3874.93,Cash On Delivery,Retail Store,5.0
+ORD10513,2026-02-24,Bengaluru,Electronics,Laptop Stand,5.0,4900.64,0,13498.152500000002,Card,Online,4.1
+ORD10370,2026-01-09,Hyderabad,Books,Ikigai,2.0,598.41,10,1077.14,Card,Retail Store,3.8
+ORD10061,2026-06-24,Pune,Books,Data Science Handbook,5.0,1019.7,5,4843.57,Upi,Retail Store,3.9
+ORD10399,2026-03-26,Pune,Fashion,Cotton T-Shirt,1.0,1049.33,0,1049.33,Upi,Online,3.1
+ORD10406,2026-06-22,Madurai,Books,Atomic Habits,4.0,592.04,5,2249.75,Upi,Retail Store,3.9
+ORD10210,2026-03-04,Hyderabad,Home & Kitchen,Air Fryer,1.0,5642.01875,10,5318.59,Cash On Delivery,Online,4.6
+ORD10595,2026-01-09,Coimbatore,Fashion,Cotton T-Shirt,8.5,1643.9,20,2630.24,Card,Online,4.3
+ORD10451,2026-02-03,Bengaluru,Electronics,Bluetooth Speaker,2.0,2527.95,20,4044.72,Cash On Delivery,Online,4.0
+ORD10560,2026-01-13,Bengaluru,Home & Kitchen,Steel Bottle,2.0,3735.77,10,6724.39,Upi,Retail Store,3.9
+ORD10175,2026-04-26,Coimbatore,Electronics,Smart Watch,5.0,3781.07,10,13498.152500000002,Card,Online,2.65
+ORD10351,2026-04-13,Madurai,Electronics,Laptop Stand,3.0,3815.34,0,11446.02,Net Banking,Retail Store,5.0
+ORD10251,2026-01-10,Pune,Fitness,Dumbbell Set,4.0,944.98,20,3023.94,Card,Online,4.5
+ORD10302,2026-05-09,Chennai,Books,Atomic Habits,3.0,577.61,25,1299.62,Upi,Retail Store,4.1
+ORD10030,2026-01-18,Pune,Books,Python Crash Course,1.0,1223.84,15,1040.26,Cash On Delivery,Retail Store,4.7
+ORD10571,2026-04-10,Madurai,Electronics,Laptop Stand,2.0,4042.52,25,6063.78,Cash On Delivery,Marketplace,3.8
+ORD10102,2026-03-04,Bengaluru,Home & Kitchen,Mixer Grinder,2.0,5642.01875,10,11167.85,Upi,Marketplace,4.3
+ORD10219,2026-01-31,Coimbatore,Books,Python Crash Course,1.0,825.46,10,742.91,Upi,Retail Store,4.3
+ORD10293,2026-04-17,Coimbatore,Electronics,Wireless Earbuds,3.0,1050.96,0,3152.88,Card,Online,4.5
+ORD10275,2026-05-22,Bengaluru,Electronics,Smart Watch,4.0,2313.37,10,8328.13,Upi,Retail Store,3.1
+ORD10418,2026-06-28,Pune,Books,Python Crash Course,2.0,910.76,10,1639.37,Card,Online,4.2
+ORD10272,2026-02-10,Pune,Electronics,Usb-C Hub,1.0,4413.37,25,3310.03,Card,Marketplace,4.1
+ORD10204,2026-05-22,Chennai,Fashion,Sunglasses,2.0,749.72,0,1499.44,Upi,Retail Store,4.5
+ORD10535,2026-05-17,Coimbatore,Home & Kitchen,Non-Stick Pan,1.0,5642.01875,10,5388.27,Card,Online,4.1
+ORD10422,2026-01-13,Madurai,Home & Kitchen,Mixer Grinder,1.0,4605.02,5,4374.77,Upi,Online,3.4
+ORD10285,2026-04-17,Chennai,Fashion,Sunglasses,1.0,1022.57,5,971.44,Upi,Online,4.1
+ORD10232,2026-02-22,Bengaluru,Fashion,Cotton T-Shirt,1.0,1379.3,0,1379.3,Upi,Online,4.5
+ORD10082,2026-01-23,Bengaluru,Electronics,Bluetooth Speaker,5.0,3254.48,10,13498.152500000002,Upi,Online,4.3
+ORD10341,2026-05-28,Bengaluru,Fashion,Running Shoes,5.0,2693.98,20,10775.92,Card,Online,3.9
+ORD10444,2026-02-12,Bengaluru,Home & Kitchen,Mixer Grinder,2.0,5488.55,10,9879.39,Cash On Delivery,Marketplace,4.5
+ORD10228,2026-01-07,Bengaluru,Books,Data Science Handbook,4.0,1168.05,0,4672.2,Upi,Online,4.2
+ORD10064,2026-01-09,Madurai,Books,Python Crash Course,1.0,671.7,25,503.78,Cash On Delivery,Retail Store,3.4
+ORD10156,2026-02-12,Pune,Fashion,Denim Jacket,1.0,1422.18,25,1066.63,Cash On Delivery,Marketplace,4.2
+ORD10073,2026-01-19,Bengaluru,Fashion,Cotton T-Shirt,1.0,2898.44,15,2463.67,Card,Online,3.6
+ORD10383,2026-03-01,Coimbatore,Home & Kitchen,Air Fryer,2.0,2196.37,0,4392.74,Upi,Online,3.6
+ORD10584,2026-04-13,Pune,Fashion,Sunglasses,1.0,1175.84,15,999.46,Upi,Retail Store,4.4
+ORD10119,2026-02-01,Hyderabad,Electronics,Laptop Stand,1.0,1539.42,0,1539.42,Card,Online,4.8
+ORD10585,2026-02-15,Madurai,Fitness,Skipping Rope,4.0,399.95,25,1199.85,Card,Online,3.8
+ORD10311,2026-05-03,Coimbatore,Fitness,Resistance Bands,4.0,1727.03,0,6908.12,Upi,Online,3.2
+ORD10581,2026-05-10,Madurai,Fashion,Sunglasses,1.0,2196.53,10,1976.88,Upi,Online,4.1
+ORD10212,2026-06-17,Chennai,Electronics,Bluetooth Speaker,2.0,858.32,0,1716.64,Upi,Online,4.0
+ORD10141,2026-02-04,Pune,Electronics,Wireless Earbuds,5.0,2103.75,20,8415.0,Cash On Delivery,Marketplace,4.4
+ORD10574,2026-04-26,Pune,Fitness,Yoga Mat,2.0,1896.09,0,3792.18,Upi,Marketplace,4.2
+ORD10229,2026-01-17,Madurai,Fashion,Denim Jacket,3.0,1009.9,15,2575.24,Net Banking,Retail Store,4.1
+ORD10413,2026-03-28,Pune,Fitness,Resistance Bands,1.0,1464.36,20,1171.49,Upi,Online,3.6
+ORD10189,2026-03-01,Bengaluru,Fashion,Denim Jacket,3.0,1332.87,10,3598.75,Upi,Retail Store,4.1
+ORD10515,2026-04-30,Hyderabad,Fashion,Denim Jacket,5.0,1191.01,0,5955.05,Upi,Online,2.8
+ORD10470,2026-05-21,Hyderabad,Fashion,Cotton T-Shirt,2.0,1811.28,25,2716.92,Upi,Online,4.5
+ORD10007,2026-05-19,Coimbatore,Home & Kitchen,Steel Bottle,2.0,3933.89,0,7867.78,Upi,Online,4.2
+ORD10105,2026-01-04,Bengaluru,Home & Kitchen,Mixer Grinder,3.0,4510.17,10,12853.98,Upi,Retail Store,4.1
+ORD10115,2026-03-17,Madurai,Books,Data Science Handbook,4.0,1120.23,25,3360.69,Cash On Delivery,Online,4.7
+ORD10478,2026-04-29,Pune,Fashion,Running Shoes,1.0,1188.16,20,950.53,Net Banking,Marketplace,3.6
+ORD10497,2026-04-24,Bengaluru,Electronics,Bluetooth Speaker,1.0,3408.18,10,3067.36,Upi,Online,3.9
+ORD10495,2026-02-11,Bengaluru,Books,Ikigai,3.0,990.13,10,2673.35,Upi,Marketplace,4.1
+ORD10569,2026-01-20,Pune,Books,Python Crash Course,5.0,844.64,0,4223.2,Upi,Marketplace,3.7
+ORD10429,2026-02-09,Coimbatore,Fitness,Skipping Rope,1.0,2305.06,25,1728.8,Upi,Retail Store,4.1
+ORD10305,2026-06-26,Coimbatore,Books,Atomic Habits,2.0,1048.51,0,2097.02,Cash On Delivery,Online,3.6
+ORD10416,2026-01-13,Bengaluru,Home & Kitchen,Mixer Grinder,1.0,5642.01875,0,5954.41,Cash On Delivery,Online,3.6
+ORD10400,2026-03-24,Bengaluru,Electronics,Smart Watch,1.0,1198.98,10,959.18,Cash On Delivery,Online,3.0
+ORD10291,2026-04-28,Chennai,Electronics,Bluetooth Speaker,5.0,2391.33,15,10163.15,Cash On Delivery,Online,4.9
+ORD10559,2026-05-24,Chennai,Fashion,Sunglasses,2.0,1565.82,10,2818.48,Net Banking,Online,4.5
+ORD10178,2026-04-05,Hyderabad,Home & Kitchen,Air Fryer,5.0,4365.96,10,13498.152500000002,Upi,Retail Store,3.1
+ORD10474,2026-04-26,Bengaluru,Home & Kitchen,Mixer Grinder,1.0,1373.11,5,1304.45,Upi,Online,4.7
+ORD10043,2026-01-10,Bengaluru,Home & Kitchen,Non-Stick Pan,1.0,631.04,0,631.04,Upi,Marketplace,2.7
+ORD10074,2026-01-11,Bengaluru,Electronics,Usb-C Hub,1.0,2413.92,20,1931.14,Upi,Online,4.1
+ORD10542,2026-03-30,Bengaluru,Electronics,Wireless Earbuds,1.0,2415.14,25,1811.36,Net Banking,Marketplace,3.6
+ORD10067,2026-03-03,Bengaluru,Fitness,Skipping Rope,1.0,531.34,15,451.64,Upi,Online,3.1
+ORD10012,2026-04-15,Pune,Fashion,Denim Jacket,1.0,1263.89,20,1011.11,Upi,Retail Store,3.7
+ORD10333,2026-06-03,Pune,Home & Kitchen,Mixer Grinder,4.0,4164.41,0,13498.152500000002,Net Banking,Online,4.2
+ORD10245,2026-04-14,Hyderabad,Electronics,Laptop Stand,2.0,2820.78,20,4513.25,Card,Retail Store,3.8
+ORD10549,2026-05-01,Bengaluru,Fashion,Denim Jacket,3.0,1280.53,25,2881.19,Net Banking,Online,5.0
+ORD10200,2026-05-17,Bengaluru,Fashion,Running Shoes,1.0,1687.26,20,1349.81,Cash On Delivery,Online,4.3
+ORD10084,2026-05-12,Madurai,Fashion,Denim Jacket,2.0,2193.05,10,3947.49,Card,Online,4.1
+ORD10445,2026-03-30,Chennai,Electronics,Usb-C Hub,2.0,2400.67,10,4321.21,Card,Retail Store,4.1
+ORD10364,2026-02-09,Coimbatore,Home & Kitchen,Air Fryer,1.0,5449.55,0,5449.55,Cash On Delivery,Online,4.1
+ORD10080,2026-01-06,Chennai,Fashion,Denim Jacket,1.0,694.27,20,555.42,Cash On Delivery,Retail Store,2.9
+ORD10024,2026-04-18,Madurai,Electronics,Laptop Stand,2.0,4857.17,0,9714.34,Upi,Online,3.5
+ORD10391,2026-06-09,Madurai,Fashion,Denim Jacket,3.0,2531.26,10,6834.4,Cash On Delivery,Online,4.1
+ORD10306,2026-03-31,Chennai,Home & Kitchen,Mixer Grinder,4.0,4225.18,20,13498.152500000002,Card,Online,5.0
+ORD10166,2026-06-20,Bengaluru,Electronics,Wireless Earbuds,1.0,1366.16,0,1366.16,Upi,Online,4.5
+ORD10337,2026-03-01,Coimbatore,Home & Kitchen,Non-Stick Pan,2.0,2455.73,15,4174.74,Cash On Delivery,Online,3.4
+ORD10214,2026-04-07,Madurai,Fitness,Dumbbell Set,5.0,1433.07,20,5732.28,Cash On Delivery,Online,3.7
+ORD10138,2026-06-26,Coimbatore,Fitness,Yoga Mat,2.0,2088.28,10,3758.9,Upi,Online,4.4
+ORD10564,2026-05-25,Hyderabad,Electronics,Wireless Earbuds,2.0,2443.08,0,4886.16,Card,Online,4.4
+ORD10546,2026-01-21,Madurai,Electronics,Wireless Earbuds,1.0,3677.32,15,3125.72,Cash On Delivery,Online,4.7
+ORD10177,2026-01-13,Chennai,Electronics,Wireless Earbuds,1.0,1303.46,10,1173.11,Card,Retail Store,4.1
+ORD10010,2026-03-10,Coimbatore,Electronics,Bluetooth Speaker,3.0,2672.86,0,8018.58,Upi,Marketplace,3.8
+ORD10408,2026-04-14,Hyderabad,Electronics,Usb-C Hub,2.0,3525.68,10,6346.22,Cash On Delivery,Online,3.5
+ORD10239,2026-05-18,Chennai,Electronics,Bluetooth Speaker,1.0,997.45,5,947.58,Card,Retail Store,4.1
+ORD10409,2026-04-22,Bengaluru,Fashion,Sunglasses,5.0,1847.19,0,9235.95,Cash On Delivery,Online,4.5
+ORD10269,2026-05-14,Madurai,Electronics,Wireless Earbuds,2.0,1997.31,20,3195.7,Net Banking,Online,4.1
+ORD10085,2026-01-18,Hyderabad,Books,Atomic Habits,2.0,706.96,25,1060.44,Net Banking,Online,4.3
+ORD10292,2026-01-29,Pune,Fashion,Cotton T-Shirt,3.0,1639.62,5,13498.152500000002,Net Banking,Online,5.0
+ORD10313,2026-02-04,Chennai,Fashion,Sunglasses,2.0,975.05,15,1657.58,Upi,Marketplace,3.5
+ORD10321,2026-03-17,Chennai,Fitness,Resistance Bands,3.0,2344.71,10,5627.3,Upi,Retail Store,4.1
+ORD10404,2026-06-03,Madurai,Electronics,Wireless Earbuds,2.0,2114.97,10,3383.95,Upi,Marketplace,4.1
+ORD10248,2026-01-10,Bengaluru,Home & Kitchen,Air Fryer,2.0,2771.57,5,5265.98,Card,Online,4.2
+ORD10507,2026-02-23,Hyderabad,Fashion,Running Shoes,1.0,1756.94,10,1581.25,Upi,Online,4.9
+ORD10300,2026-03-27,Bengaluru,Electronics,Usb-C Hub,2.0,3163.65,0,6327.3,Cash On Delivery,Retail Store,3.9
+ORD10154,2026-01-13,Madurai,Electronics,Laptop Stand,2.0,3760.12,0,7520.24,Upi,Marketplace,3.3
+ORD10076,2026-05-04,Bengaluru,Fashion,Denim Jacket,1.0,1698.66,20,1358.93,Card,Retail Store,5.0
+ORD10093,2026-01-30,Chennai,Books,Data Science Handbook,2.0,841.36,10,1514.45,Cash On Delivery,Online,4.1
+ORD10322,2026-05-16,Chennai,Books,Ikigai,2.0,445.44,20,712.7,Upi,Marketplace,3.5
+ORD10069,2026-04-25,Hyderabad,Electronics,Bluetooth Speaker,1.0,2702.78,25,2027.09,Card,Online,4.9
+ORD10016,2026-04-11,Madurai,Books,Python Crash Course,5.0,439.25,5,2086.44,Cash On Delivery,Retail Store,2.9
+ORD10381,2026-04-24,Madurai,Electronics,Wireless Earbuds,1.0,3596.62,20,2877.3,Card,Online,4.1
+ORD10205,2026-01-08,Coimbatore,Home & Kitchen,Air Fryer,5.0,5642.01875,15,13498.152500000002,Net Banking,Online,3.6
+ORD10089,2026-02-05,Hyderabad,Home & Kitchen,Steel Bottle,5.0,3358.08,0,13498.152500000002,Card,Online,4.1
+ORD10523,2026-05-25,Bengaluru,Electronics,Smart Watch,1.0,1789.75,25,1342.31,Card,Online,3.9
+ORD10118,2026-04-02,Hyderabad,Home & Kitchen,Steel Bottle,1.0,5037.74,0,5037.74,Upi,Retail Store,4.1
+ORD10417,2026-03-15,Hyderabad,Home & Kitchen,Mixer Grinder,1.0,713.5,25,535.12,Net Banking,Online,4.0
+ORD10442,2026-01-03,Coimbatore,Electronics,Usb-C Hub,4.0,3044.81,25,9134.43,Card,Online,4.1
+ORD10034,2026-06-05,Coimbatore,Home & Kitchen,Mixer Grinder,1.0,4698.31,10,4228.48,Upi,Marketplace,4.1
+ORD10001,2026-05-07,Pune,Books,Data Science Handbook,2.0,1157.6,0,2315.2,Upi,Online,2.7
+ORD10334,2026-03-05,Pune,Electronics,Wireless Earbuds,1.0,2339.09,0,2339.09,Upi,Marketplace,3.9
+ORD10375,2026-06-08,Bengaluru,Electronics,Wireless Earbuds,3.0,1849.72,20,4439.33,Card,Retail Store,4.4
+ORD10361,2026-02-14,Bengaluru,Fitness,Skipping Rope,1.0,656.87,0,656.87,Card,Marketplace,3.5
+ORD10453,2026-02-14,Coimbatore,Home & Kitchen,Mixer Grinder,2.0,4871.73,25,7307.59,Card,Online,3.4
+ORD10583,2026-04-29,Chennai,Home & Kitchen,Non-Stick Pan,1.0,2562.91,5,2434.76,Card,Online,3.8
+ORD10023,2026-06-22,Pune,Electronics,Wireless Earbuds,2.0,3583.03,5,6807.76,Card,Online,4.0
+ORD10480,2026-06-22,Bengaluru,Electronics,Bluetooth Speaker,2.0,4338.13,10,7808.63,Cash On Delivery,Retail Store,3.7
+ORD10117,2026-01-27,Madurai,Home & Kitchen,Steel Bottle,4.0,1590.21,0,6360.84,Upi,Online,4.1
+ORD10090,2026-05-17,Bengaluru,Fitness,Resistance Bands,1.0,561.69,10,505.52,Card,Online,4.2
+ORD10183,2026-01-14,Hyderabad,Fashion,Denim Jacket,2.0,2342.79,0,4685.58,Card,Marketplace,4.2
+ORD10249,2026-03-11,Madurai,Electronics,Smart Watch,1.0,4225.07,20,3380.06,Net Banking,Online,3.9
+ORD10500,2026-02-09,Madurai,Fashion,Sunglasses,1.0,2037.08,5,1935.23,Upi,Retail Store,3.7
+ORD10019,2026-02-27,Bengaluru,Fitness,Yoga Mat,5.0,1464.55,10,6590.48,Cash On Delivery,Online,4.3
+ORD10342,2026-02-12,Madurai,Fashion,Denim Jacket,1.0,1247.78,10,1123.0,Cash On Delivery,Online,3.0
+ORD10389,2026-06-03,Bengaluru,Fitness,Yoga Mat,1.0,2470.82,0,2470.82,Card,Online,4.7
+ORD10145,2026-02-05,Pune,Electronics,Smart Watch,1.0,1064.98,0,1064.98,Upi,Marketplace,4.6
+ORD10449,2026-01-21,Coimbatore,Fitness,Resistance Bands,1.0,2017.04,0,2017.04,Net Banking,Online,4.6
+ORD10299,2026-02-13,Coimbatore,Electronics,Laptop Stand,2.0,1077.68,15,1832.06,Cash On Delivery,Marketplace,4.7
+ORD10591,2026-02-19,Coimbatore,Fitness,Resistance Bands,1.0,1486.37,10,1337.73,Cash On Delivery,Online,4.2
+ORD10534,2026-01-08,Coimbatore,Books,Python Crash Course,1.0,638.68,15,542.88,Upi,Retail Store,4.9
+ORD10276,2026-05-25,Madurai,Books,Python Crash Course,1.0,1181.08,10,1062.97,Card,Marketplace,5.0
+ORD10265,2026-06-09,Bengaluru,Home & Kitchen,Air Fryer,4.0,2316.2,20,7411.84,Net Banking,Online,5.0
+ORD10368,2026-04-14,Chennai,Books,Ikigai,5.0,621.03,25,2328.86,Upi,Online,4.1
+ORD10437,2026-04-17,Hyderabad,Books,Data Science Handbook,1.0,774.33,20,619.46,Card,Online,3.8
+ORD10168,2026-05-22,Madurai,Home & Kitchen,Steel Bottle,4.0,1355.93,0,5423.72,Card,Retail Store,4.9
+ORD10055,2026-01-26,Hyderabad,Fashion,Cotton T-Shirt,4.0,2974.8,15,10114.32,Upi,Online,5.0
+ORD10290,2026-01-17,Bengaluru,Home & Kitchen,Steel Bottle,2.0,5642.01875,15,10914.88,Upi,Marketplace,4.8
+ORD10047,2026-04-15,Coimbatore,Electronics,Smart Watch,5.0,2064.64,10,9290.88,Card,Online,4.8
+ORD10094,2026-05-20,Pune,Fashion,Sunglasses,2.0,2399.04,0,4798.08,Upi,Online,5.0
+ORD10288,2026-02-09,Hyderabad,Electronics,Bluetooth Speaker,1.0,1296.64,25,972.48,Upi,Online,3.8
+ORD10421,2026-01-12,Bengaluru,Books,Ikigai,4.0,489.06,15,1662.8,Upi,Online,3.7
+ORD10109,2026-06-27,Madurai,Fitness,Skipping Rope,5.0,2162.14,25,8108.02,Card,Online,3.2
+ORD10297,2026-04-09,Bengaluru,Electronics,Laptop Stand,2.0,1879.03,25,2818.55,Card,Retail Store,4.7
+ORD10196,2026-06-25,Chennai,Books,Data Science Handbook,5.0,1204.9,0,6024.5,Card,Online,4.5
+ORD10518,2026-04-30,Chennai,Electronics,Wireless Earbuds,2.0,3017.92,10,5432.26,Cash On Delivery,Online,4.2
+ORD10596,2026-02-26,Bengaluru,Electronics,Wireless Earbuds,1.0,2888.75,0,2888.75,Card,Retail Store,4.1
+ORD10365,2026-03-12,Pune,Electronics,Laptop Stand,4.0,2269.18,10,9076.72,Upi,Online,5.0
+ORD10415,2026-05-05,Hyderabad,Fashion,Running Shoes,1.0,577.1,0,577.1,Upi,Online,4.5
+ORD10008,2026-02-12,Bengaluru,Electronics,Smart Watch,2.0,4383.29,0,8766.58,Card,Retail Store,3.5
+ORD10420,2026-06-10,Chennai,Electronics,Usb-C Hub,2.0,1292.41,0,2584.82,Upi,Retail Store,3.6
+ORD10431,2026-03-04,Coimbatore,Electronics,Smart Watch,1.0,3123.76,10,3123.76,Upi,Marketplace,4.1
+ORD10330,2026-06-24,Hyderabad,Home & Kitchen,Steel Bottle,2.0,3472.19,0,6944.38,Net Banking,Online,4.2
+ORD10235,2026-01-13,Pune,Home & Kitchen,Non-Stick Pan,1.0,4869.1,0,4869.1,Upi,Marketplace,5.0
+ORD10279,2026-05-06,Coimbatore,Home & Kitchen,Mixer Grinder,1.0,1877.14,20,1501.71,Cash On Delivery,Online,4.1
+ORD10512,2026-04-23,Hyderabad,Books,Ikigai,1.0,805.15,15,684.38,Upi,Online,3.9
+ORD10070,2026-06-14,Madurai,Fitness,Dumbbell Set,1.0,1048.49,25,786.37,Upi,Online,3.7
+ORD10597,2026-06-30,Bengaluru,Fashion,Running Shoes,1.0,1837.61,10,1653.85,Upi,Retail Store,4.7
+ORD10440,2026-05-17,Madurai,Fashion,Denim Jacket,2.0,949.86,10,1709.75,Upi,Online,4.4
+ORD10303,2026-01-26,Pune,Fashion,Cotton T-Shirt,2.0,1284.39,10,2311.9,Cash On Delivery,Online,4.2
+ORD10498,2026-06-14,Bengaluru,Electronics,Laptop Stand,4.0,4637.82,0,13498.152500000002,Upi,Retail Store,3.0
+ORD10250,2026-04-05,Bengaluru,Electronics,Usb-C Hub,5.0,4510.4,15,13498.152500000002,Upi,Retail Store,3.4
+ORD10278,2026-03-06,Coimbatore,Fitness,Yoga Mat,1.0,1970.29,10,1773.26,Upi,Online,4.0
+ORD10150,2026-03-19,Pune,Books,Data Science Handbook,3.0,1080.76,25,2431.71,Card,Retail Store,4.0
+ORD10125,2026-03-19,Coimbatore,Fashion,Running Shoes,1.0,637.18,10,573.46,Net Banking,Online,4.1
+ORD10466,2026-01-20,Chennai,Fashion,Sunglasses,4.0,2704.21,0,10816.84,Card,Online,4.8
+ORD10506,2026-01-31,Bengaluru,Fashion,Sunglasses,2.0,637.71,10,1147.88,Card,Retail Store,4.4
+ORD10186,2026-06-30,Bengaluru,Fashion,Cotton T-Shirt,4.0,2623.33,5,9968.65,Card,Marketplace,2.7
+ORD10463,2026-03-01,Bengaluru,Electronics,Laptop Stand,2.0,4366.74,20,6986.78,Upi,Online,4.3
+ORD10317,2026-05-06,Bengaluru,Electronics,Wireless Earbuds,3.0,3322.38,0,9967.14,Net Banking,Retail Store,4.8
+ORD10575,2026-03-11,Madurai,Fitness,Yoga Mat,5.0,428.12,20,1712.48,Upi,Online,4.0
+ORD10494,2026-06-05,Coimbatore,Home & Kitchen,Non-Stick Pan,3.0,1707.38,10,4609.93,Cash On Delivery,Retail Store,3.8
+ORD10142,2026-01-23,Coimbatore,Fitness,Resistance Bands,4.0,2377.27,15,8082.72,Net Banking,Retail Store,4.4
+ORD10020,2026-05-31,Bengaluru,Fitness,Skipping Rope,1.0,612.93,0,612.93,Upi,Online,4.0
+ORD10173,2026-03-31,Hyderabad,Electronics,Usb-C Hub,3.0,3165.8,10,8547.66,Upi,Marketplace,3.7
+ORD10491,2026-02-09,Hyderabad,Fitness,Resistance Bands,1.0,1816.35,10,1634.71,Upi,Marketplace,4.1
+ORD10530,2026-04-11,Madurai,Electronics,Smart Watch,1.0,1187.75,15,1009.59,Card,Marketplace,2.9
+ORD10026,2026-02-14,Madurai,Home & Kitchen,Non-Stick Pan,4.0,3276.99,10,11797.16,Upi,Retail Store,3.2
+ORD10410,2026-04-23,Pune,Electronics,Smart Watch,1.0,3281.53,0,3281.53,Card,Online,4.1
+ORD10482,2026-04-10,Bengaluru,Electronics,Laptop Stand,2.0,3069.4,25,4604.1,Upi,Online,4.1
+ORD10378,2026-01-15,Pune,Books,Atomic Habits,2.0,1003.46,10,1806.23,Upi,Online,4.0
+ORD10323,2026-05-27,Bengaluru,Books,Atomic Habits,3.0,438.01,20,1051.22,Upi,Online,3.5
+ORD10246,2026-04-08,Chennai,Home & Kitchen,Air Fryer,4.0,4285.09,25,12855.27,Cash On Delivery,Retail Store,3.5
+ORD10540,2026-02-06,Chennai,Home & Kitchen,Mixer Grinder,1.0,4621.72,5,4390.63,Upi,Online,4.2
+ORD10155,2026-03-26,Bengaluru,Electronics,Smart Watch,1.0,1539.69,0,1539.69,Upi,Online,4.4
+ORD10127,2026-04-15,Bengaluru,Fashion,Cotton T-Shirt,1.0,2870.61,0,2870.61,Card,Marketplace,4.5
+ORD10114,2026-06-26,Hyderabad,Fashion,Cotton T-Shirt,1.0,2318.61,0,2318.61,Card,Online,5.0
+ORD10174,2026-06-06,Bengaluru,Electronics,Smart Watch,3.0,1880.97,10,5078.62,Upi,Online,3.7
+ORD10058,2026-06-04,Pune,Books,Atomic Habits,2.0,1067.63,15,1814.97,Upi,Online,4.1
+ORD10350,2026-05-28,Madurai,Books,Data Science Handbook,2.0,428.14,10,770.65,Upi,Retail Store,3.3
+ORD10223,2026-02-15,Chennai,Fashion,Running Shoes,1.0,2744.94,20,2195.95,Upi,Retail Store,4.4
+ORD10281,2026-02-14,Madurai,Electronics,Bluetooth Speaker,2.0,1298.9,5,2467.91,Upi,Marketplace,4.8
+ORD10018,2026-06-19,Bengaluru,Electronics,Laptop Stand,2.0,1874.05,25,2811.07,Upi,Retail Store,4.1
+ORD10405,2026-02-17,Madurai,Fashion,Denim Jacket,1.0,1102.72,5,1047.58,Card,Online,4.8
+ORD10256,2026-05-06,Bengaluru,Home & Kitchen,Non-Stick Pan,5.0,2281.8,10,10268.1,Card,Retail Store,4.5
+ORD10332,2026-01-12,Chennai,Fashion,Sunglasses,2.0,1228.74,10,2211.73,Upi,Online,4.1
+ORD10598,2026-03-02,Hyderabad,Fashion,Cotton T-Shirt,2.0,2567.48,10,4621.46,Net Banking,Online,4.8
+ORD10191,2026-03-22,Chennai,Books,Python Crash Course,1.0,905.57,0,905.57,Upi,Online,3.3
+ORD10347,2026-03-22,Bengaluru,Electronics,Smart Watch,1.0,3954.56,0,3954.56,Upi,Online,3.0
+ORD10548,2026-01-01,Hyderabad,Home & Kitchen,Steel Bottle,5.0,751.96,0,3759.8,Cash On Delivery,Online,4.7
+ORD10552,2026-02-15,Madurai,Electronics,Laptop Stand,2.0,2662.41,5,5058.58,Upi,Online,3.7
+ORD10095,2026-03-23,Madurai,Books,Data Science Handbook,1.0,712.57,0,712.57,Upi,Online,3.7
+ORD10181,2026-05-04,Hyderabad,Electronics,Smart Watch,3.0,3632.95,10,9808.96,Upi,Online,3.4
+ORD10376,2026-02-20,Chennai,Fashion,Running Shoes,1.0,1153.14,5,1095.48,Upi,Online,4.5
+ORD10357,2026-05-28,Bengaluru,Fitness,Skipping Rope,1.0,2441.7,5,2319.61,Cash On Delivery,Online,4.7
+ORD10339,2026-05-05,Pune,Fitness,Resistance Bands,2.0,784.76,10,1412.57,Upi,Retail Store,3.8
+ORD10006,2026-05-01,Madurai,Electronics,Usb-C Hub,1.0,4104.08,20,3283.26,Upi,Online,3.1
+ORD10046,2026-01-17,Bengaluru,Fitness,Dumbbell Set,3.0,721.22,5,2055.48,Card,Retail Store,3.7
+ORD10320,2026-03-12,Chennai,Fashion,Running Shoes,3.0,2118.69,20,5084.86,Cash On Delivery,Marketplace,4.1
+ORD10424,2026-06-07,Coimbatore,Electronics,Bluetooth Speaker,1.0,2413.09,20,1930.47,Card,Online,4.0
+ORD10017,2026-01-07,Hyderabad,Electronics,Laptop Stand,5.0,1765.9,0,8829.5,Upi,Marketplace,3.6
+ORD10049,2026-01-07,Hyderabad,Electronics,Usb-C Hub,2.0,2130.57,25,3195.86,Card,Retail Store,3.9
+ORD10570,2026-01-18,Madurai,Books,Data Science Handbook,1.0,1122.67,0,1122.67,Net Banking,Marketplace,3.3
+ORD10004,2026-03-09,Bengaluru,Books,Atomic Habits,5.0,624.83,25,2343.11,Upi,Retail Store,4.5
+ORD10355,2026-03-27,Pune,Fitness,Dumbbell Set,1.0,1058.55,15,899.77,Cash On Delivery,Retail Store,4.4
+ORD10328,2026-05-29,Coimbatore,Home & Kitchen,Steel Bottle,3.0,4753.3,10,12833.91,Upi,Online,4.9
+ORD10590,2026-05-25,Pune,Books,Data Science Handbook,1.0,437.37,20,349.9,Upi,Online,5.0
+ORD10394,2026-04-28,Chennai,Fashion,Cotton T-Shirt,1.0,1355.72,5,1287.93,Upi,Retail Store,5.0
+ORD10538,2026-05-07,Bengaluru,Electronics,Bluetooth Speaker,4.0,1719.29,20,5501.73,Upi,Online,4.4
+ORD10329,2026-04-26,Hyderabad,Electronics,Wireless Earbuds,1.0,1600.05,20,1280.04,Upi,Retail Store,4.1
+ORD10226,2026-04-05,Madurai,Fashion,Running Shoes,2.0,2914.51,5,5537.57,Card,Marketplace,3.8
+ORD10027,2026-01-27,Chennai,Electronics,Wireless Earbuds,4.0,2102.41,25,6307.23,Upi,Online,4.6
+ORD10519,2026-04-21,Chennai,Fashion,Running Shoes,5.0,1930.22,15,8203.43,Net Banking,Online,4.1
+ORD10264,2026-03-19,Bengaluru,Fitness,Resistance Bands,3.0,1469.1,0,4407.3,Cash On Delivery,Retail Store,3.4
+ORD10051,2026-04-05,Bengaluru,Fitness,Yoga Mat,5.0,1431.81,15,6085.19,Upi,Online,3.6
+ORD10230,2026-01-08,Bengaluru,Home & Kitchen,Mixer Grinder,1.0,2363.84,15,2009.26,Net Banking,Retail Store,3.0
+ORD10038,2026-02-26,Chennai,Books,Data Science Handbook,1.0,663.19,10,596.87,Upi,Retail Store,4.0
+ORD10158,2026-01-20,Madurai,Home & Kitchen,Non-Stick Pan,2.0,5535.02,25,8302.53,Cash On Delivery,Marketplace,3.4
+ORD10238,2026-01-28,Coimbatore,Electronics,Laptop Stand,1.0,2332.2,10,2332.2,Cash On Delivery,Online,2.65
+ORD10599,2026-06-14,Hyderabad,Electronics,Bluetooth Speaker,3.0,4845.19,10,13082.01,Cash On Delivery,Marketplace,4.6
+ORD10176,2026-06-14,Pune,Fitness,Skipping Rope,4.0,1100.56,25,3301.68,Upi,Online,4.0
+ORD10524,2026-01-26,Bengaluru,Electronics,Laptop Stand,2.0,3171.28,10,6025.43,Card,Online,3.6
+ORD10531,2026-03-19,Coimbatore,Electronics,Usb-C Hub,1.0,1982.42,10,1784.18,Upi,Marketplace,4.1
+ORD10195,2026-06-17,Pune,Fashion,Cotton T-Shirt,1.0,2560.04,10,2304.04,Net Banking,Online,4.8
+ORD10526,2026-04-28,Chennai,Fashion,Sunglasses,2.0,984.0,25,1476.0,Upi,Online,3.7
+ORD10354,2026-05-24,Coimbatore,Fashion,Cotton T-Shirt,1.0,2261.81,5,2148.72,Cash On Delivery,Online,5.0
+ORD10566,2026-01-03,Chennai,Electronics,Laptop Stand,3.0,2556.83,10,6903.44,Upi,Marketplace,3.9
+ORD10532,2026-01-03,Chennai,Fashion,Sunglasses,1.0,715.21,20,572.17,Card,Marketplace,3.3
+ORD10068,2026-04-18,Pune,Home & Kitchen,Mixer Grinder,5.0,4734.2,15,13498.152500000002,Upi,Online,4.2
+ORD10468,2026-06-08,Chennai,Electronics,Bluetooth Speaker,1.0,1124.72,20,899.78,Net Banking,Online,4.1
+ORD10169,2026-01-22,Coimbatore,Books,Python Crash Course,3.0,586.85,10,1584.5,Upi,Retail Store,4.1
+ORD10353,2026-03-20,Chennai,Electronics,Bluetooth Speaker,2.0,2924.05,25,4386.08,Upi,Online,4.9
+ORD10163,2026-03-13,Hyderabad,Fashion,Denim Jacket,4.0,721.61,0,2886.44,Upi,Online,3.0
+ORD10310,2026-01-09,Hyderabad,Books,Atomic Habits,5.0,764.5,25,2866.88,Net Banking,Online,3.6
+ORD10194,2026-01-19,Coimbatore,Books,Data Science Handbook,4.0,1010.71,0,4042.84,Upi,Online,3.6
+ORD10153,2026-05-09,Hyderabad,Fashion,Cotton T-Shirt,5.0,2400.37,10,12001.85,Upi,Online,3.5
+ORD10356,2026-05-09,Bengaluru,Fashion,Cotton T-Shirt,2.0,1230.17,0,2460.34,Cash On Delivery,Online,3.2
+ORD10366,2026-03-17,Bengaluru,Electronics,Usb-C Hub,1.0,1464.83,25,1098.62,Cash On Delivery,Retail Store,4.1
+ORD10227,2026-01-23,Coimbatore,Fashion,Cotton T-Shirt,1.0,1904.02,10,1904.02,Upi,Retail Store,4.1
+ORD10362,2026-01-29,Pune,Home & Kitchen,Steel Bottle,3.0,2755.47,5,7853.09,Card,Marketplace,4.4
+ORD10473,2026-03-16,Pune,Books,Atomic Habits,1.0,904.18,20,723.34,Net Banking,Retail Store,3.6
+ORD10104,2026-03-17,Hyderabad,Home & Kitchen,Steel Bottle,2.0,5642.01875,5,11306.54,Upi,Online,4.1
+ORD10427,2026-05-28,Madurai,Home & Kitchen,Steel Bottle,2.0,3094.21,10,5569.58,Cash On Delivery,Marketplace,4.5
+ORD10075,2026-04-02,Bengaluru,Electronics,Bluetooth Speaker,4.0,804.18,0,3216.72,Cash On Delivery,Online,3.2
+ORD10120,2026-06-07,Bengaluru,Fashion,Cotton T-Shirt,5.0,2937.99,25,11017.46,Cash On Delivery,Retail Store,3.1
+ORD10423,2026-02-01,Bengaluru,Electronics,Bluetooth Speaker,4.0,3332.46,25,9997.38,Cash On Delivery,Retail Store,4.3
+ORD10508,2026-02-01,Hyderabad,Electronics,Wireless Earbuds,1.0,3811.71,20,3049.37,Upi,Retail Store,3.6
+ORD10587,2026-01-29,Hyderabad,Home & Kitchen,Steel Bottle,1.0,1303.65,10,1173.29,Cash On Delivery,Online,4.6
+ORD10208,2026-04-07,Bengaluru,Electronics,Bluetooth Speaker,4.0,2436.54,5,9258.85,Upi,Online,4.1
+ORD10363,2026-05-02,Bengaluru,Home & Kitchen,Air Fryer,2.0,5642.01875,0,11642.92,Upi,Online,3.9
+ORD10384,2026-01-08,Bengaluru,Electronics,Wireless Earbuds,2.0,3678.49,25,5517.73,Card,Retail Store,3.7
+ORD10371,2026-05-02,Madurai,Electronics,Wireless Earbuds,1.0,2190.36,0,2190.36,Net Banking,Retail Store,3.7
+ORD10479,2026-05-04,Chennai,Electronics,Laptop Stand,3.0,1373.69,0,4121.07,Upi,Online,4.1
+ORD10009,2026-01-31,Chennai,Home & Kitchen,Air Fryer,2.0,5401.72,5,10263.27,Upi,Online,3.8
+ORD10412,2026-06-06,Hyderabad,Books,Atomic Habits,1.0,888.51,5,844.08,Cash On Delivery,Online,4.1
+ORD10037,2026-01-16,Hyderabad,Fitness,Skipping Rope,1.0,600.77,10,510.65,Upi,Marketplace,4.1
+ORD10140,2026-06-01,Coimbatore,Books,Ikigai,1.0,358.82,0,358.82,Upi,Online,4.4
+ORD10254,2026-04-16,Hyderabad,Home & Kitchen,Steel Bottle,1.0,5642.01875,25,4688.81,Card,Online,4.3
+ORD10304,2026-05-08,Bengaluru,Electronics,Smart Watch,1.0,4937.53,0,4937.53,Upi,Marketplace,5.0
+ORD10426,2026-03-26,Bengaluru,Books,Data Science Handbook,1.0,329.48,10,296.53,Upi,Marketplace,3.2
+ORD10060,2026-01-02,Madurai,Fashion,Running Shoes,1.0,1995.19,10,1795.67,Card,Online,4.1
+ORD10112,2026-06-27,Chennai,Fashion,Running Shoes,2.0,2831.25,5,13498.152500000002,Cash On Delivery,Retail Store,4.3
+ORD10533,2026-05-15,Chennai,Fashion,Cotton T-Shirt,1.0,2413.6,10,2292.92,Card,Retail Store,3.4
+ORD10397,2026-01-29,Chennai,Fashion,Running Shoes,1.0,1743.92,15,1482.33,Card,Online,3.3
+ORD10434,2026-01-05,Madurai,Books,Data Science Handbook,1.0,317.23,25,237.92,Card,Online,4.1
+ORD10263,2026-03-18,Hyderabad,Electronics,Bluetooth Speaker,5.0,3198.1,0,13498.152500000002,Upi,Online,4.4
+ORD10520,2026-02-16,Bengaluru,Fashion,Denim Jacket,4.0,1856.19,25,5568.57,Upi,Online,4.7
+ORD10298,2026-05-29,Madurai,Electronics,Smart Watch,5.0,2923.04,10,13153.68,Card,Online,4.1
+ORD10151,2026-05-27,Madurai,Fitness,Resistance Bands,1.0,1262.93,15,1073.49,Cash On Delivery,Online,4.1
+ORD10267,2026-05-26,Bengaluru,Fashion,Denim Jacket,1.0,1728.03,10,1555.23,Card,Online,4.1
+ORD10539,2026-03-12,Hyderabad,Fashion,Running Shoes,5.0,1903.69,10,8566.61,Upi,Online,3.0
+ORD10360,2026-06-30,Hyderabad,Books,Atomic Habits,1.0,343.4,10,309.06,Card,Online,4.1
+ORD10551,2026-04-08,Bengaluru,Books,Python Crash Course,2.0,400.14,15,680.24,Upi,Online,4.4
+ORD10039,2026-03-28,Pune,Fashion,Sunglasses,5.0,2449.75,10,11023.88,Upi,Marketplace,4.1
+ORD10469,2026-05-12,Bengaluru,Electronics,Smart Watch,2.0,4396.62,20,7034.59,Upi,Retail Store,3.5
+ORD10308,2026-06-14,Coimbatore,Books,Data Science Handbook,3.0,1168.09,0,3504.27,Upi,Online,3.8
+ORD10199,2026-06-17,Madurai,Books,Ikigai,1.0,917.66,10,825.89,Upi,Retail Store,4.2
+ORD10433,2026-06-17,Pune,Electronics,Usb-C Hub,2.0,1045.96,0,2091.92,Upi,Online,3.6
+ORD10147,2026-04-29,Hyderabad,Fashion,Running Shoes,1.0,1300.84,0,1300.84,Upi,Marketplace,4.1
+ORD10594,2026-04-29,Bengaluru,Home & Kitchen,Steel Bottle,2.0,1470.6,10,2647.08,Upi,Retail Store,3.4
+ORD10553,2026-06-02,Hyderabad,Fitness,Skipping Rope,4.0,1086.75,10,3912.3,Upi,Retail Store,3.9
+ORD10148,2026-04-05,Hyderabad,Electronics,Usb-C Hub,1.0,2889.12,10,2600.21,Card,Online,4.0
+ORD10457,2026-01-07,Coimbatore,Electronics,Bluetooth Speaker,3.0,3970.11,0,11910.33,Upi,Online,3.7
+ORD10349,2026-05-16,Madurai,Books,Ikigai,2.0,998.98,0,1997.96,Card,Online,3.8
+ORD10326,2026-05-26,Bengaluru,Electronics,Usb-C Hub,2.0,955.7,5,1815.83,Upi,Retail Store,3.1
+ORD10572,2026-01-12,Pune,Electronics,Usb-C Hub,1.0,4005.23,5,3804.97,Card,Online,4.6
+ORD10124,2026-02-08,Bengaluru,Home & Kitchen,Air Fryer,1.0,4608.21,0,4608.21,Upi,Marketplace,3.4
+ORD10525,2026-03-28,Bengaluru,Electronics,Bluetooth Speaker,1.0,4250.86,0,4250.86,Cash On Delivery,Retail Store,4.3
+ORD10097,2026-06-22,Pune,Fashion,Running Shoes,1.0,813.16,10,813.16,Upi,Online,4.9
+ORD10144,2026-02-07,Bengaluru,Home & Kitchen,Mixer Grinder,1.0,1528.39,20,1222.71,Upi,Online,5.0
+ORD10240,2026-06-29,Bengaluru,Fashion,Denim Jacket,1.0,1986.97,0,1986.97,Card,Retail Store,4.0
+ORD10395,2026-06-29,Bengaluru,Electronics,Smart Watch,5.0,1679.99,15,7139.96,Upi,Retail Store,4.1
+ORD10454,2026-06-06,Hyderabad,Fashion,Cotton T-Shirt,1.0,2164.54,10,1948.09,Net Banking,Online,4.2
+ORD10098,2026-02-28,Hyderabad,Electronics,Smart Watch,1.0,4649.76,0,4649.76,Upi,Marketplace,4.4
+ORD10372,2026-05-26,Bengaluru,Books,Ikigai,4.0,1029.27,10,3705.37,Cash On Delivery,Online,4.9
+ORD10325,2026-04-11,Madurai,Fitness,Skipping Rope,8.5,595.89,10,446.92,Upi,Retail Store,4.6
+ORD10280,2026-04-15,Bengaluru,Home & Kitchen,Mixer Grinder,5.0,5593.93,0,13498.152500000002,Net Banking,Online,4.1
+ORD10294,2026-03-27,Chennai,Home & Kitchen,Steel Bottle,5.0,4533.32,20,13498.152500000002,Net Banking,Online,3.6
+ORD10255,2026-03-09,Bengaluru,Fashion,Sunglasses,1.0,1817.86,25,1363.39,Card,Online,4.7
+ORD10401,2026-01-28,Coimbatore,Fashion,Denim Jacket,1.0,1737.25,20,1389.8,Net Banking,Online,3.9
+ORD10123,2026-02-01,Hyderabad,Electronics,Bluetooth Speaker,5.0,3513.42,20,13498.152500000002,Upi,Online,4.0
+ORD10184,2026-01-18,Hyderabad,Fashion,Denim Jacket,1.0,1041.29,0,1041.29,Upi,Retail Store,4.1
+ORD10203,2026-03-13,Hyderabad,Electronics,Bluetooth Speaker,1.0,2716.5,10,2580.67,Upi,Online,3.7
+ORD10324,2026-01-24,Bengaluru,Fashion,Running Shoes,1.0,909.63,0,909.63,Cash On Delivery,Retail Store,4.5
+ORD10247,2026-05-13,Coimbatore,Electronics,Smart Watch,2.0,1730.3,0,3460.6,Upi,Marketplace,4.9
+ORD10573,2026-06-10,Pune,Fitness,Dumbbell Set,1.0,941.35,10,847.22,Card,Retail Store,4.1
+ORD10443,2026-01-25,Chennai,Home & Kitchen,Air Fryer,2.0,1700.8,10,3061.44,Cash On Delivery,Online,3.4
+ORD10517,2026-05-10,Pune,Books,Python Crash Course,1.0,630.81,15,536.19,Upi,Online,4.1
+ORD10447,2026-04-30,Bengaluru,Electronics,Usb-C Hub,1.0,1494.23,5,1419.52,Card,Online,2.65
+ORD10550,2026-04-02,Coimbatore,Electronics,Bluetooth Speaker,1.0,1518.06,15,1290.35,Upi,Online,4.1
+ORD10425,2026-01-04,Madurai,Home & Kitchen,Air Fryer,1.0,5640.49,5,5358.47,Upi,Online,5.0
+ORD10126,2026-01-23,Madurai,Electronics,Wireless Earbuds,1.0,3401.19,10,3061.07,Net Banking,Online,5.0
+ORD10403,2026-04-30,Pune,Books,Atomic Habits,5.0,950.96,15,4041.58,Card,Online,4.1
+ORD10464,2026-05-05,Bengaluru,Home & Kitchen,Non-Stick Pan,1.0,2607.15,10,2607.15,Card,Online,4.3
+ORD10450,2026-03-31,Madurai,Electronics,Wireless Earbuds,1.0,2810.46,0,2810.46,Card,Online,3.3
+ORD10224,2026-06-08,Bengaluru,Electronics,Laptop Stand,5.0,3942.76,10,13498.152500000002,Upi,Online,4.0
+ORD10343,2026-04-06,Pune,Home & Kitchen,Mixer Grinder,2.0,1508.73,5,2866.59,Card,Retail Store,4.1
+ORD10054,2026-01-02,Coimbatore,Home & Kitchen,Non-Stick Pan,2.0,4380.24,5,8322.46,Cash On Delivery,Marketplace,4.1
+ORD10220,2026-05-28,Coimbatore,Home & Kitchen,Air Fryer,1.0,4126.35,0,4126.35,Upi,Marketplace,3.8
+ORD10130,2026-03-04,Chennai,Home & Kitchen,Air Fryer,2.0,2491.22,25,3736.83,Upi,Online,4.1
+ORD10577,2026-04-06,Chennai,Books,Python Crash Course,5.0,541.8,25,2031.75,Cash On Delivery,Online,4.1
+ORD10430,2026-04-17,Madurai,Books,Atomic Habits,2.0,743.84,0,1487.68,Net Banking,Online,4.3
+ORD10487,2026-04-25,Bengaluru,Electronics,Smart Watch,1.0,2657.62,10,1993.21,Card,Retail Store,4.5
+ORD10568,2026-03-09,Coimbatore,Books,Atomic Habits,1.0,1166.58,10,1049.92,Upi,Online,4.3
+ORD10432,2026-05-23,Hyderabad,Electronics,Bluetooth Speaker,2.0,4724.98,20,7559.97,Card,Online,4.1
+ORD10101,2026-04-25,Pune,Fashion,Sunglasses,1.0,879.82,20,703.86,Card,Retail Store,4.1
+ORD10439,2026-01-28,Coimbatore,Books,Data Science Handbook,5.0,602.25,10,2710.12,Card,Retail Store,5.0
+ORD10387,2026-02-16,Hyderabad,Fitness,Resistance Bands,1.0,1561.18,10,1561.18,Upi,Online,2.8
+ORD10295,2026-03-17,Madurai,Books,Ikigai,8.5,582.6,15,495.21,Upi,Retail Store,4.7
+ORD10268,2026-04-01,Madurai,Fashion,Running Shoes,2.0,1954.0,0,3908.0,Cash On Delivery,Marketplace,4.8
+ORD10502,2026-06-16,Pune,Fashion,Running Shoes,2.0,1592.61,10,2866.7,Card,Online,2.65
+ORD10452,2026-02-24,Bengaluru,Electronics,Smart Watch,1.0,2610.1,20,2088.08,Cash On Delivery,Marketplace,4.0
+ORD10113,2026-03-18,Coimbatore,Electronics,Laptop Stand,4.0,1539.7,0,6158.8,Net Banking,Marketplace,3.7
+ORD10180,2026-02-23,Bengaluru,Electronics,Bluetooth Speaker,3.0,4620.15,0,13498.152500000002,Card,Retail Store,3.7
+ORD10458,2026-01-15,Chennai,Books,Ikigai,1.0,1120.37,25,840.28,Cash On Delivery,Marketplace,4.1
+ORD10501,2026-02-12,Bengaluru,Home & Kitchen,Non-Stick Pan,3.0,2975.75,0,8927.25,Upi,Online,4.5
+ORD10489,2026-06-30,Bengaluru,Electronics,Wireless Earbuds,3.0,2453.11,15,6255.43,Card,Online,5.0
+ORD10374,2026-06-30,Hyderabad,Electronics,Laptop Stand,5.0,1870.07,10,8415.32,Cash On Delivery,Online,4.3
+ORD10315,2026-04-26,Madurai,Fitness,Yoga Mat,1.0,2127.07,10,1914.36,Upi,Retail Store,3.0
+ORD10152,2026-06-11,Chennai,Electronics,Smart Watch,3.0,3937.53,0,11812.59,Upi,Online,4.0
+ORD10172,2026-02-24,Hyderabad,Fashion,Denim Jacket,5.0,2707.82,20,10831.28,Cash On Delivery,Online,3.9
+ORD10234,2026-05-05,Hyderabad,Books,Atomic Habits,1.0,727.39,0,727.39,Upi,Online,4.6
+ORD10307,2026-05-05,Bengaluru,Electronics,Wireless Earbuds,5.0,2369.47,0,11847.35,Upi,Marketplace,4.1
+ORD10465,2026-02-08,Hyderabad,Electronics,Bluetooth Speaker,5.0,4656.26,0,13498.152500000002,Upi,Online,4.3
+ORD10165,2026-02-03,Bengaluru,Electronics,Bluetooth Speaker,2.0,1641.36,0,3282.72,Cash On Delivery,Online,5.0
+ORD10318,2026-01-08,Hyderabad,Home & Kitchen,Steel Bottle,5.0,4599.27,5,13498.152500000002,Net Banking,Online,4.6
+ORD10137,2026-03-25,Bengaluru,Fashion,Sunglasses,2.0,599.24,10,1078.63,Upi,Online,4.3
+ORD10411,2026-05-12,Coimbatore,Fitness,Resistance Bands,1.0,1879.8,0,1879.8,Cash On Delivery,Online,4.2
+ORD10198,2026-02-09,Pune,Home & Kitchen,Mixer Grinder,1.0,1630.36,10,1467.32,Cash On Delivery,Online,3.8
+ORD10359,2026-05-25,Hyderabad,Fashion,Denim Jacket,3.0,2786.85,25,6270.41,Cash On Delivery,Online,4.1
+ORD10259,2026-03-22,Chennai,Electronics,Laptop Stand,1.0,815.36,10,733.82,Cash On Delivery,Marketplace,4.9
+ORD10233,2026-06-28,Bengaluru,Fashion,Denim Jacket,1.0,1155.82,10,1040.24,Card,Online,3.2
+ORD10116,2026-04-07,Chennai,Fitness,Skipping Rope,1.0,679.08,5,645.13,Cash On Delivery,Online,4.1
+ORD10121,2026-01-05,Coimbatore,Fashion,Running Shoes,4.0,2275.33,10,8191.19,Upi,Retail Store,3.8
+ORD10471,2026-03-04,Bengaluru,Electronics,Bluetooth Speaker,2.0,1501.9,0,3003.8,Card,Online,4.4
+ORD10283,2026-05-14,Bengaluru,Electronics,Usb-C Hub,5.0,4918.18,25,13498.152500000002,Upi,Online,4.7
+ORD10377,2026-03-02,Coimbatore,Electronics,Bluetooth Speaker,4.0,2951.72,0,11806.88,Upi,Marketplace,4.5
+ORD10385,2026-05-08,Bengaluru,Fitness,Skipping Rope,2.0,1923.49,15,3269.93,Upi,Online,2.8
+ORD10225,2026-02-05,Coimbatore,Fashion,Denim Jacket,1.0,1463.8,0,1463.8,Card,Retail Store,4.0
+ORD10592,2026-02-24,Bengaluru,Fashion,Denim Jacket,1.0,2366.14,20,1892.91,Cash On Delivery,Online,3.5
+ORD10496,2026-01-29,Hyderabad,Electronics,Wireless Earbuds,1.0,3800.49,0,3800.49,Upi,Online,4.2
+ORD10348,2026-03-20,Pune,Fashion,Running Shoes,2.0,1880.68,15,3197.16,Upi,Retail Store,2.8
+ORD10128,2026-01-24,Bengaluru,Fashion,Sunglasses,2.0,1960.88,10,3529.58,Card,Online,4.5
+ORD10446,2026-04-16,Madurai,Fashion,Cotton T-Shirt,1.0,871.44,15,13498.152500000002,Upi,Marketplace,3.4
+ORD10286,2026-06-20,Hyderabad,Books,Atomic Habits,1.0,1057.04,5,1004.19,Upi,Online,3.7
+ORD10576,2026-06-14,Hyderabad,Electronics,Wireless Earbuds,1.0,1135.08,0,1135.08,Upi,Retail Store,2.65
+ORD10044,2026-06-01,Chennai,Fitness,Yoga Mat,4.0,1849.96,20,5919.87,Card,Marketplace,4.1
+ORD10108,2026-06-04,Coimbatore,Home & Kitchen,Air Fryer,2.0,5642.01875,20,9793.65,Upi,Online,3.4
+ORD10527,2026-06-23,Madurai,Fitness,Yoga Mat,5.0,1403.36,10,6315.12,Upi,Retail Store,4.1
+ORD10484,2026-01-29,Hyderabad,Electronics,Bluetooth Speaker,1.0,1315.48,20,1052.38,Upi,Online,4.1
+ORD10134,2026-06-24,Bengaluru,Fashion,Cotton T-Shirt,2.0,2912.54,0,5825.08,Upi,Online,3.6
+ORD10441,2026-03-09,Chennai,Fashion,Sunglasses,2.0,2797.06,10,5034.71,Cash On Delivery,Online,4.1
+ORD10062,2026-02-22,Madurai,Home & Kitchen,Air Fryer,5.0,5642.01875,0,13498.152500000002,Upi,Retail Store,5.0
+ORD10045,2026-02-19,Pune,Electronics,Usb-C Hub,3.0,1609.77,0,4829.31,Card,Online,4.7
+ORD10170,2026-05-03,Bengaluru,Fitness,Skipping Rope,1.0,1932.52,5,1835.89,Upi,Marketplace,4.1
+ORD10066,2026-06-04,Pune,Fitness,Resistance Bands,3.0,859.97,10,2321.92,Upi,Online,5.0
+ORD10284,2026-04-27,Bengaluru,Fashion,Cotton T-Shirt,4.0,2208.61,5,8392.72,Cash On Delivery,Online,4.1
+ORD10086,2026-02-08,Madurai,Electronics,Usb-C Hub,4.0,4631.85,10,13498.152500000002,Card,Retail Store,4.1
+ORD10243,2026-05-12,Madurai,Books,Ikigai,1.0,1199.28,25,899.46,Cash On Delivery,Retail Store,4.5
+ORD10187,2026-06-05,Bengaluru,Fitness,Yoga Mat,2.0,1722.91,15,2928.95,Upi,Online,4.6
+ORD10327,2026-02-11,Madurai,Electronics,Wireless Earbuds,2.0,2221.52,0,4443.04,Net Banking,Retail Store,3.5
+ORD10160,2026-05-31,Bengaluru,Electronics,Laptop Stand,5.0,2491.09,0,12455.45,Upi,Marketplace,3.7
+ORD10013,2026-05-31,Hyderabad,Home & Kitchen,Mixer Grinder,3.0,1097.22,20,2633.33,Upi,Retail Store,4.3
+ORD10036,2026-04-14,Coimbatore,Home & Kitchen,Mixer Grinder,1.0,3932.21,0,3932.21,Card,Retail Store,2.65
+ORD10029,2026-02-15,Hyderabad,Electronics,Bluetooth Speaker,1.0,1793.33,0,1793.33,Card,Online,5.0
+ORD10171,2026-03-27,Chennai,Fitness,Dumbbell Set,1.0,1721.18,15,1463.0,Upi,Retail Store,4.9
+ORD10143,2026-03-07,Chennai,Fashion,Running Shoes,2.0,1464.85,5,2783.21,Upi,Marketplace,4.2
+ORD10237,2026-05-05,Hyderabad,Fashion,Cotton T-Shirt,5.0,2162.03,25,8107.61,Card,Online,3.9
+ORD10504,2026-02-13,Bengaluru,Electronics,Bluetooth Speaker,5.0,4003.56,10,13498.152500000002,Net Banking,Online,3.9
+ORD10541,2026-05-21,Bengaluru,Electronics,Bluetooth Speaker,4.0,1923.12,0,7692.48,Upi,Marketplace,3.4
+ORD10586,2026-05-13,Bengaluru,Home & Kitchen,Steel Bottle,1.0,4410.47,15,3748.9,Upi,Online,3.7
+ORD10222,2026-01-16,Pune,Fitness,Dumbbell Set,2.0,2332.07,25,3498.11,Upi,Online,5.0
+ORD10096,2026-01-16,Madurai,Electronics,Smart Watch,1.0,1476.27,0,1476.27,Card,Online,4.2
+ORD10052,2026-03-02,Bengaluru,Books,Ikigai,1.0,579.61,10,521.65,Cash On Delivery,Marketplace,3.9
+ORD10241,2026-02-14,Bengaluru,Books,Atomic Habits,5.0,1104.77,0,5523.85,Card,Marketplace,4.2
+ORD10529,2026-03-02,Pune,Fashion,Sunglasses,1.0,2020.13,15,1717.11,Card,Marketplace,4.8
+ORD10352,2026-05-17,Bengaluru,Fitness,Yoga Mat,5.0,2324.66,25,8717.47,Card,Marketplace,3.2
+ORD10537,2026-06-30,Coimbatore,Books,Python Crash Course,1.0,444.34,10,399.91,Upi,Retail Store,3.9
+ORD10179,2026-06-02,Madurai,Electronics,Bluetooth Speaker,1.0,1833.68,20,1466.94,Cash On Delivery,Online,3.2
+ORD10461,2026-02-09,Pune,Home & Kitchen,Steel Bottle,1.0,5642.01875,25,4242.18,Card,Online,4.7
+ORD10547,2026-01-12,Bengaluru,Fashion,Denim Jacket,1.0,2080.43,15,1768.37,Upi,Online,3.3
+ORD10042,2026-06-12,Bengaluru,Home & Kitchen,Mixer Grinder,3.0,1132.6,10,2888.13,Upi,Marketplace,4.5
+ORD10578,2026-06-06,Madurai,Fitness,Skipping Rope,5.0,1348.75,0,6743.75,Cash On Delivery,Online,3.5
+ORD10543,2026-03-22,Hyderabad,Fitness,Yoga Mat,2.0,1117.21,10,2234.42,Upi,Online,4.2
+ORD10207,2026-06-18,Pune,Fashion,Cotton T-Shirt,1.0,1558.14,0,1558.14,Cash On Delivery,Online,4.1
+ORD10393,2026-05-30,Bengaluru,Electronics,Smart Watch,2.0,3052.78,15,5189.73,Card,Online,4.0
+ORD10398,2026-01-26,Coimbatore,Electronics,Laptop Stand,1.0,1029.05,15,874.69,Card,Online,3.4
+ORD10522,2026-01-19,Chennai,Electronics,Smart Watch,1.0,1314.23,10,1182.81,Upi,Online,3.4
+ORD10218,2026-04-13,Madurai,Fashion,Cotton T-Shirt,1.0,1378.82,10,1240.94,Cash On Delivery,Marketplace,4.4
+ORD10005,2026-02-26,Madurai,Fashion,Cotton T-Shirt,4.0,2249.66,0,8998.64,Card,Online,4.1
+ORD10554,2026-04-10,Coimbatore,Fashion,Denim Jacket,1.0,2903.54,15,2468.01,Net Banking,Retail Store,4.1
+ORD10099,2026-01-28,Hyderabad,Books,Ikigai,3.0,767.76,20,1842.62,Cash On Delivery,Retail Store,4.4
+ORD10407,2026-05-06,Bengaluru,Electronics,Wireless Earbuds,4.0,1980.52,15,6733.77,Upi,Online,3.6
+ORD10503,2026-01-02,Chennai,Fashion,Denim Jacket,2.0,562.83,0,1125.66,Upi,Marketplace,4.1
+ORD10048,2026-02-20,Hyderabad,Fashion,Cotton T-Shirt,1.0,834.24,25,625.68,Upi,Online,4.9
+ORD10033,2026-04-07,Coimbatore,Fitness,Skipping Rope,2.0,1054.98,10,1898.96,Upi,Online,5.0
+ORD10201,2026-06-10,Chennai,Fitness,Dumbbell Set,3.0,598.18,5,1704.81,Upi,Online,3.7
+ORD10135,2026-06-27,Hyderabad,Books,Data Science Handbook,2.0,863.39,15,1467.76,Upi,Retail Store,3.4
+ORD10028,2026-04-17,Hyderabad,Electronics,Wireless Earbuds,1.0,1023.2,10,920.88,Cash On Delivery,Marketplace,4.8
+ORD10545,2026-04-14,Bengaluru,Fashion,Denim Jacket,2.0,513.63,0,1027.26,Upi,Retail Store,5.0
+ORD10231,2026-02-28,Hyderabad,Fashion,Cotton T-Shirt,2.0,1589.34,0,3178.68,Net Banking,Online,4.3
+ORD10490,2026-05-24,Bengaluru,Electronics,Usb-C Hub,2.0,4531.91,15,7704.25,Cash On Delivery,Retail Store,5.0
+ORD10379,2026-01-24,Madurai,Fashion,Denim Jacket,5.0,2899.57,10,13048.07,Upi,Online,3.5
+ORD10289,2026-02-10,Pune,Fashion,Running Shoes,1.0,1869.99,5,1776.49,Upi,Marketplace,4.3
+ORD10419,2026-01-25,Hyderabad,Fitness,Skipping Rope,4.0,572.89,25,1718.67,Card,Marketplace,3.6
+ORD10392,2026-04-09,Hyderabad,Fashion,Cotton T-Shirt,1.0,1795.75,25,1346.81,Upi,Marketplace,4.3
+ORD10499,2026-01-02,Madurai,Electronics,Smart Watch,5.0,1232.02,10,5544.09,Upi,Online,3.3
+ORD10139,2026-06-23,Bengaluru,Electronics,Smart Watch,2.0,4971.88,10,8949.38,Upi,Marketplace,4.3
+ORD10063,2026-06-27,Madurai,Fashion,Sunglasses,5.0,1661.43,5,7891.79,Cash On Delivery,Marketplace,4.5
+ORD10472,2026-01-27,Bengaluru,Fashion,Running Shoes,2.0,1765.53,5,3354.51,Upi,Online,4.1
+ORD10129,2026-06-17,Hyderabad,Fashion,Running Shoes,2.0,2081.87,10,3747.37,Card,Online,2.8
+ORD10521,2026-03-23,Pune,Fitness,Yoga Mat,1.0,506.34,25,379.75,Upi,Online,3.1
+ORD10065,2026-04-23,Chennai,Books,Atomic Habits,1.0,533.54,0,533.54,Upi,Online,3.8
+ORD10015,2026-04-14,Bengaluru,Fashion,Denim Jacket,2.0,2843.57,0,5687.14,Upi,Online,4.1
+ORD10157,2026-05-24,Chennai,Home & Kitchen,Air Fryer,5.0,5642.01875,10,13498.152500000002,Card,Online,4.9
+ORD10041,2026-01-21,Pune,Electronics,Bluetooth Speaker,5.0,4080.43,10,13498.152500000002,Upi,Marketplace,2.65
+ORD10493,2026-05-18,Madurai,Fashion,Running Shoes,3.0,1215.73,10,3282.47,Upi,Online,4.1
+ORD10380,2026-05-21,Bengaluru,Home & Kitchen,Mixer Grinder,3.0,4427.58,10,11954.47,Upi,Online,4.6
+ORD10188,2026-05-25,Bengaluru,Fitness,Dumbbell Set,5.0,2297.13,10,10337.09,Card,Retail Store,4.1
+ORD10217,2026-02-18,Hyderabad,Fashion,Sunglasses,2.0,2697.53,0,5395.06,Upi,Online,4.3
+ORD10053,2026-01-22,Pune,Fashion,Denim Jacket,1.0,2001.1,15,1700.93,Upi,Retail Store,2.65
+ORD10338,2026-01-22,Pune,Books,Python Crash Course,1.0,806.25,15,685.31,Upi,Marketplace,4.2
+ORD10296,2026-03-02,Chennai,Electronics,Bluetooth Speaker,5.0,2974.09,0,13498.152500000002,Upi,Marketplace,4.4
+ORD10252,2026-06-01,Bengaluru,Electronics,Smart Watch,1.0,1776.48,10,1687.66,Upi,Retail Store,4.0
+ORD10462,2026-04-10,Coimbatore,Fashion,Denim Jacket,1.0,839.07,10,755.16,Card,Marketplace,3.6
+ORD10456,2026-05-12,Madurai,Electronics,Wireless Earbuds,3.0,4031.95,10,10886.26,Upi,Marketplace,4.4
+ORD10270,2026-01-31,Chennai,Fitness,Yoga Mat,5.0,2229.93,0,11149.65,Card,Online,4.9
+ORD10202,2026-04-05,Chennai,Electronics,Smart Watch,2.0,2539.29,10,4570.72,Card,Online,3.9
+ORD10162,2026-06-01,Chennai,Books,Data Science Handbook,4.0,677.32,15,2302.89,Upi,Online,3.2
+ORD10556,2026-03-07,Bengaluru,Home & Kitchen,Air Fryer,1.0,5642.01875,5,5778.55,Card,Online,3.0
+ORD10402,2026-03-23,Madurai,Home & Kitchen,Air Fryer,2.0,2077.59,20,3324.14,Upi,Marketplace,4.7
+ORD10477,2026-05-09,Hyderabad,Home & Kitchen,Mixer Grinder,2.0,1863.64,10,3354.55,Upi,Online,4.1
+ORD10106,2026-02-21,Pune,Electronics,Usb-C Hub,1.0,1381.35,5,1312.28,Cash On Delivery,Marketplace,4.3
+ORD10390,2026-03-14,Bengaluru,Fitness,Skipping Rope,2.0,1017.79,0,2035.58,Cash On Delivery,Online,4.0
+ORD10002,2026-05-29,Bengaluru,Fashion,Cotton T-Shirt,5.0,2108.66,10,9488.97,Cash On Delivery,Retail Store,4.4
+ORD10582,2026-02-01,Chennai,Home & Kitchen,Air Fryer,4.0,4852.42,0,13498.152500000002,Card,Retail Store,4.1
+ORD10562,2026-02-26,Coimbatore,Home & Kitchen,Non-Stick Pan,1.0,3212.16,5,3051.55,Cash On Delivery,Retail Store,3.9
+ORD10081,2026-01-23,Madurai,Electronics,Wireless Earbuds,5.0,3293.09,0,13498.152500000002,Net Banking,Online,4.2
+ORD10206,2026-03-28,Hyderabad,Fashion,Cotton T-Shirt,4.0,1308.75,0,5235.0,Net Banking,Online,5.0
+ORD10035,2026-04-18,Madurai,Electronics,Usb-C Hub,5.0,4162.71,10,13498.152500000002,Card,Online,4.5
+ORD10509,2026-03-16,Hyderabad,Fashion,Denim Jacket,5.0,1225.18,20,4900.72,Card,Retail Store,4.1
+ORD10428,2026-06-05,Madurai,Electronics,Usb-C Hub,1.0,2498.94,25,1874.2,Card,Online,3.6
+ORD10455,2026-02-15,Bengaluru,Fashion,Denim Jacket,1.0,2949.03,0,2949.03,Upi,Retail Store,3.4
+ORD10367,2026-01-24,Bengaluru,Electronics,Smart Watch,2.0,1686.13,5,3203.65,Upi,Online,4.1
+ORD10092,2026-06-27,Chennai,Fitness,Skipping Rope,5.0,2465.82,10,13498.152500000002,Card,Online,3.3
+ORD10340,2026-06-17,Chennai,Fitness,Resistance Bands,1.0,1940.96,20,1552.77,Upi,Marketplace,4.6
+ORD10565,2026-03-22,Hyderabad,Fashion,Running Shoes,1.0,2707.45,0,2707.45,Net Banking,Retail Store,4.7
+ORD10346,2026-05-22,Pune,Electronics,Wireless Earbuds,1.0,4960.64,15,4216.54,Card,Retail Store,3.4
+ORD10242,2026-01-20,Coimbatore,Fashion,Cotton T-Shirt,2.0,1716.79,10,3261.9,Upi,Online,4.9
+ORD10014,2026-03-04,Chennai,Electronics,Smart Watch,5.0,3239.46,10,13498.152500000002,Cash On Delivery,Online,4.5
+ORD10316,2026-03-02,Chennai,Fashion,Sunglasses,1.0,964.35,10,867.92,Net Banking,Marketplace,4.1
+ORD10388,2026-06-22,Hyderabad,Fitness,Resistance Bands,2.0,353.15,0,706.3,Cash On Delivery,Online,3.8
+ORD10274,2026-03-25,Coimbatore,Fashion,Cotton T-Shirt,1.0,1179.11,10,1061.2,Upi,Marketplace,3.9
+ORD10167,2026-06-16,Pune,Home & Kitchen,Air Fryer,4.0,1843.51,10,6636.64,Cash On Delivery,Online,4.9
+ORD10485,2026-05-21,Madurai,Electronics,Wireless Earbuds,3.0,1372.74,15,3500.49,Upi,Marketplace,5.0
+ORD10505,2026-02-10,Coimbatore,Books,Ikigai,1.0,1279.24,20,1023.39,Upi,Online,4.6
+ORD10244,2026-06-23,Coimbatore,Home & Kitchen,Air Fryer,1.0,4712.91,0,4712.91,Upi,Online,3.0
+ORD10567,2026-06-07,Coimbatore,Home & Kitchen,Steel Bottle,4.0,4228.62,10,13498.152500000002,Upi,Retail Store,4.5
+ORD10563,2026-02-02,Chennai,Electronics,Laptop Stand,1.0,2568.35,15,2183.1,Upi,Retail Store,3.8
+ORD10190,2026-02-02,Bengaluru,Fashion,Cotton T-Shirt,1.0,1289.9,0,1289.9,Card,Online,4.3
+ORD10476,2026-06-18,Coimbatore,Fashion,Denim Jacket,5.0,662.04,25,2482.65,Upi,Online,4.1
+ORD10511,2026-02-01,Madurai,Electronics,Bluetooth Speaker,2.0,4313.06,5,8194.81,Upi,Retail Store,3.0
+ORD10059,2026-06-16,Bengaluru,Fashion,Denim Jacket,1.0,1495.38,25,1121.54,Upi,Marketplace,4.1
+ORD10475,2026-01-21,Coimbatore,Fashion,Denim Jacket,2.0,2671.21,25,4006.82,Net Banking,Online,3.3
+ORD10561,2026-01-21,Coimbatore,Fashion,Running Shoes,3.0,616.81,10,1665.39,Upi,Marketplace,4.6
+ORD10253,2026-01-28,Pune,Fashion,Sunglasses,3.0,2779.51,10,7504.68,Card,Retail Store,4.3
+ORD10022,2026-05-26,Madurai,Home & Kitchen,Non-Stick Pan,2.0,1777.68,20,2844.29,Net Banking,Online,4.7
+ORD10314,2026-05-18,Chennai,Electronics,Laptop Stand,1.0,3828.75,10,3445.88,Upi,Online,5.0
+ORD10460,2026-02-02,Hyderabad,Electronics,Wireless Earbuds,5.0,2624.36,0,13121.8,Net Banking,Retail Store,3.4
+ORD10161,2026-02-12,Pune,Electronics,Smart Watch,3.0,4219.79,10,11393.43,Upi,Online,3.7
+ORD10277,2026-06-21,Madurai,Electronics,Bluetooth Speaker,1.0,1103.31,10,992.98,Upi,Retail Store,4.1
+ORD10192,2026-02-06,Madurai,Fitness,Dumbbell Set,2.0,671.59,25,1007.38,Card,Online,3.7
+ORD10386,2026-03-21,Chennai,Home & Kitchen,Air Fryer,1.0,5344.32,0,5344.32,Card,Online,4.1
+ORD10414,2026-06-04,Madurai,Fashion,Running Shoes,8.5,1756.61,0,1756.61,Upi,Online,3.4
+ORD10492,2026-03-15,Bengaluru,Books,Python Crash Course,3.0,1219.4,0,3658.2,Upi,Online,4.1
+ORD10344,2026-04-12,Bengaluru,Fitness,Dumbbell Set,1.0,512.29,0,512.29,Upi,Online,4.1
+ORD10309,2026-02-27,Hyderabad,Home & Kitchen,Air Fryer,4.0,5088.62,10,13498.152500000002,Cash On Delivery,Marketplace,4.1
+ORD10131,2026-05-30,Coimbatore,Home & Kitchen,Non-Stick Pan,4.0,2117.79,10,7624.04,Net Banking,Online,4.1
+ORD10100,2026-06-17,Coimbatore,Books,Data Science Handbook,4.0,510.95,0,2043.8,Upi,Online,3.4
+ORD10373,2026-02-15,Madurai,Books,Ikigai,4.0,1260.89,10,4539.2,Card,Retail Store,5.0
+ORD10088,2026-05-11,Hyderabad,Electronics,Smart Watch,5.0,2383.01,20,9532.04,Card,Online,4.0
+ORD10459,2026-06-15,Bengaluru,Home & Kitchen,Steel Bottle,4.0,3582.97,10,12898.69,Cash On Delivery,Online,4.3
+ORD10331,2026-01-09,Chennai,Electronics,Usb-C Hub,5.0,3817.5,5,13498.152500000002,Net Banking,Marketplace,3.1
+ORD10215,2026-06-18,Pune,Books,Data Science Handbook,4.0,607.46,0,2429.84,Card,Online,2.8
+ORD10467,2026-03-03,Bengaluru,Home & Kitchen,Mixer Grinder,2.0,5383.3,25,8074.95,Card,Online,4.6
+ORD10122,2026-02-18,Bengaluru,Books,Atomic Habits,2.0,684.37,20,1094.99,Upi,Online,4.4
+ORD10021,2026-01-27,Bengaluru,Books,Atomic Habits,5.0,799.74,10,3598.83,Upi,Online,4.3
+ORD10072,2026-05-23,Coimbatore,Home & Kitchen,Air Fryer,4.0,5642.01875,5,13498.152500000002,Net Banking,Online,3.8
+ORD10107,2026-02-28,Hyderabad,Home & Kitchen,Steel Bottle,1.0,4289.32,0,4289.32,Upi,Marketplace,4.1
+ORD10271,2026-03-26,Bengaluru,Fashion,Denim Jacket,4.0,2272.9,0,9091.6,Net Banking,Online,4.0
+ORD10436,2026-02-26,Bengaluru,Fitness,Yoga Mat,3.0,2396.23,10,6469.82,Card,Marketplace,2.9
+ORD10103,2026-04-30,Pune,Books,Atomic Habits,5.0,830.41,20,3321.64,Upi,Retail Store,4.7
